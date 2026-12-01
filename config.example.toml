@@ -1,0 +1,29 @@
+# ============================================================
+# GYMFLOW BRIDGE - CONFIGURAZIONE DI ESEMPIO
+# ============================================================
+
+[vps]
+url = "https://app.legionrende.it"
+bridge_key = "INSERISCI_LA_TUA_BRIDGE_KEY"
+gym_id = "00000000-0000-0000-0000-000000000001"
+device_id = ""
+
+[door]
+host = "169.254.40.235"
+port = 2167
+default_open_seconds = 3
+connect_timeout_ms = 2000
+read_timeout_ms = 1500
+
+[local]
+http_port = 8787
+nfc_event_port = 2168
+electron_ws_port = 8788
+db_path = "./bridge.db"
+scan_dedup_seconds = 5
+startup_buffer_flush_ms = 2000
+
+[fallback]
+enabled = true
+check_expiry = true
+sync_interval_seconds = 300
